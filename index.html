@@ -39,7 +39,8 @@ body::before{content:"";position:fixed;inset:0;background:radial-gradient(circle
 #gate span{animation:blink 1.6s infinite}
 @keyframes blink{50%{opacity:.25}}
 main{position:relative;z-index:2;min-height:100%;display:flex;align-items:center;justify-content:center;padding:max(24px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom))}
-.card{width:100%;max-width:420px;padding:34px 26px 26px;text-align:center;border-radius:22px;background:rgba(14,10,18,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,143,199,.25);box-shadow:0 0 40px rgba(255,143,199,.15),inset 0 0 30px rgba(255,255,255,.03);opacity:0;transform:translateY(30px) scale(.97);transition:opacity 1s .3s,transform 1s .3s}
+.card{width:100%;
+      max-width:1220px;padding:34px 26px 26px;text-align:center;border-radius:22px;background:rgba(14,10,18,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,143,199,.25);box-shadow:0 0 40px rgba(255,143,199,.15),inset 0 0 30px rgba(255,255,255,.03);opacity:0;transform:translateY(30px) scale(.97);transition:opacity 1s .3s,transform 1s .3s}
 body.in .card{opacity:1;transform:none}
 .card{transform-style:preserve-3d}
 .pfp{position:relative;width:132px;height:132px;margin:0 auto 18px}
