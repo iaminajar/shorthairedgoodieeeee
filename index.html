@@ -70,23 +70,12 @@ h1{font-size:1.9rem;letter-spacing:.04em;background:linear-gradient(90deg,#fff,v
 .views{margin-top:22px;font-size:.75rem;color:var(--mute)}
 .views i{color:var(--pink);font-style:normal}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important}}
-    #editable-text {
-        outline: none;
-        cursor: text;
-    }
-
-    #editable-text:focus {
-        border-bottom: 1px dashed #999;
-    }
+   
 </style>
 
 </head>
 <body>
-    <section>
-    <h2 id="editable-text" contenteditable="true">
-        Your Name | Student | Love Football
-    </h2>
-</section>
+
    <div id="gate"><span>CLICK TO ENTER ♡</span></div>
 <canvas id="fx"></canvas>
   
@@ -111,17 +100,6 @@ h1{font-size:1.9rem;letter-spacing:.04em;background:linear-gradient(90deg,#fff,v
 
 </main>
 <script>
-const text = document.getElementById("editable-text");
-
-    text.addEventListener("input", () => {
-        const parts = text.innerText.split("|");
-
-        console.log({
-            name: parts[0]?.trim(),
-            student: parts[1]?.trim(),
-            interest: parts[2]?.trim()
-        });
-    });
 
    var gate=document.getElementById('gate');
 function enter(){gate.classList.add('hide');document.body.classList.add('in')}
